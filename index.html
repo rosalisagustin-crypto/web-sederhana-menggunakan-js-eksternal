@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Minimal Web</title>
+  <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+  <div class="background"></div>
+
+  <div class="container">
+    <div class="card">
+      <h1>Welcome</h1>
+      <p class="subtitle">Masukkan nama kamu untuk memulai</p>
+
+      <div class="input-group">
+        <input 
+            type="text" 
+            id="nameInput"
+            placeholder="Nama kamu..."
+        >
+        <span class="line"></span>
+      </div>
+
+      <button id="submitBtn" type="button">
+        Kirim
+      </button>
+
+      <div class="result" id="result">
+        Menunggu input...
+      </div>
+    </div>
+  </div>
+
+  <script src="JS/script.js"></script>
+</body>
+</html>

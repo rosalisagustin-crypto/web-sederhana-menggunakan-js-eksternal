@@ -1,0 +1,137 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+/* BACKGROUND */
+body {
+  min-height: 100vh;
+  overflow: hidden;
+  color: #111827;
+}
+
+.background {
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(circle at top left, #6366f1, transparent 40%),
+              radial-gradient(circle at bottom right, #ec4899, transparent 40%),
+              #0f172a;
+  z-index: -1;
+}
+
+/* LAYOUT */
+.container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* CARD */
+.card {
+  width: 360px;
+  padding: 36px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(20px);
+  box-shadow: 0 30px 60px rgba(0,0,0,0.25);
+  text-align: center;
+  animation: fadeUp 0.8s ease;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* TEXT */
+h1 {
+  font-size: 2rem;
+  margin-bottom: 8px;
+  color: white;
+}
+
+.subtitle {
+  font-size: 0.95rem;
+  color: #e5e7eb;
+  margin-bottom: 28px;
+}
+
+/* INPUT */
+.input-group {
+  position: relative;
+  margin-bottom: 28px;
+}
+
+input {
+  width: 100%;
+  padding: 14px 10px;
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid rgba(255,255,255,0.4);
+  color: white;
+  font-size: 1rem;
+}
+
+input::placeholder {
+  color: rgba(255,255,255,0.6);
+}
+
+input:focus {
+  outline: none;
+}
+
+.line {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: #a5b4fc;
+  transition: 0.3s;
+}
+
+input:focus + .line {
+  width: 100%;
+}
+
+/* BUTTON */
+button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #6366f1, #ec4899);
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+/* RESULT */
+.result {
+  margin-top: 24px;
+  font-size: 0.95rem;
+  color: #e5e7eb;
+  min-height: 20px;
+  transition: 0.3s;
+}
